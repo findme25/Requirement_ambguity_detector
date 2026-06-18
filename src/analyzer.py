@@ -41,7 +41,7 @@ INCOMPLETE_CONDITIONALS = [
 WEAK_MODALS = ["should", "could", "might", "may", "would"]
 
 ACCEPTANCE_KEYWORDS = [
-     "given", "when then", "so that",
+     "Acceptance Criteria:", "given", "when then", "so that",
     "in order to", "verified by", "tested by", "scenario",
 ]
 
